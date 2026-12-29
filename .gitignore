@@ -1,0 +1,11 @@
+node_modules/
+.obsidian/
+data.json
+data-*.json
+*.backup*
+.env*
+*.log
+*.zip
+work/
+outputs/
+.DS_Store

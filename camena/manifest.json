@@ -1,0 +1,9 @@
+{
+  "id": "camena",
+  "name": "Camena",
+  "version": "0.19.0",
+  "minAppVersion": "1.5.0",
+  "description": "Una compañera de escritura que avanza en su obra mientras escribís en tus notas.",
+  "author": "Camena",
+  "isDesktopOnly": true
+}
