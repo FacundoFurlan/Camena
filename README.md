@@ -1,5 +1,7 @@
 # Camena
 
+**Español** · [English](README.en.md)
+
 **Una compañera de escritura para Obsidian** · v0.19.0 · Escritorio · Español e inglés
 
 Mientras escribís en tus notas, Camena escribe sus propios libros. Cada palabra que sumás la acerca a una publicación. Con el tiempo, su escritorio se llena de objetos que elegiste y su biblioteca conserva un recuerdo de cómo trabajaban juntos cuando terminó cada obra.
@@ -9,7 +11,7 @@ Mientras escribís en tus notas, Camena escribe sus propios libros. Cada palabra
   <img src="docs/capturas/concentracion.png" width="430" alt="El mismo estudio en modo concentración, con la ilustración y el contador">
 </p>
 
-[Instalación](#instalación) · [Proyectos](#proyectos-y-conteo) · [Sesiones](#sesiones-de-escritura) · [Inspiración](#inspiración) · [Desafíos](#desafíos) · [Tienda](#tienda-e-inventario) · [Biblioteca](#biblioteca-y-editoriales) · [Carrera](#carrera-y-logros) · [Diario](#diario-y-cápsulas-del-tiempo) · [Rivalidad](#rivalidad-literaria) · [Estadísticas](#estadísticas-y-hallazgos) · [Ajustes](#ajustes-y-accesibilidad) · [Privacidad](#privacidad-y-guardado)
+[Instalación](#instalación) · [Proyectos](#proyectos-y-conteo) · [Sesiones](#sesiones-de-escritura) · [Inspiración](#inspiración) · [Desafíos](#desafíos) · [Tienda](#tienda-e-inventario) · [Biblioteca](#biblioteca-y-editoriales) · [Carrera](#carrera-y-logros) · [Diario](#diario-y-cápsulas-del-tiempo) · [Rivalidad](#rivalidad-literaria) · [Estadísticas](#estadísticas-y-hallazgos) · [Ajustes](#ajustes-y-accesibilidad) · [Privacidad](#privacidad-y-guardado) · [Licencia](#licencia)
 
 ## Instalación
 
@@ -248,6 +250,16 @@ El conteo se hace localmente a partir de los cambios del editor enfocado y su co
 Si sincronizás la bóveda, esperá a que termine la sincronización antes de abrirla en otro equipo. Ante un error de escritura, revisá espacio y permisos y ejecutá **Reintentar guardado**. Si hubo un conflicto, cerrá Obsidian y conservá ambas copias antes de elegir cuál restaurar.
 
 **Reinicio total** borra la partida activa y devuelve Camena al estado inicial. Requiere confirmación escrita con `ELIMINAR` en español o `DELETE` en inglés. Los respaldos externos y el historial de Git pueden conservar copias anteriores. Para borrar solo las estadísticas, usá **Borrar historial**.
+
+## Licencia
+
+**Copyright © 2026 Facundo Furlan.** Camena se distribuye con una [licencia personalizada de uso no comercial](LICENSE). El código está disponible para su inspección y auditoría.
+
+- **Tus textos son tuyos.** Podés usar Camena gratis para trabajar, publicar y vender lo que escribís, sin pagar regalías ni incluir créditos en tus obras.
+- Podés modificar tu instalación privada, proponer mejoras y mostrar Camena en tutoriales o reseñas con crédito al proyecto, incluso si monetizás el contenido.
+- Vender el plugin, redistribuir copias o versiones modificadas e incorporar sus recursos en otros productos requiere permiso escrito, salvo las excepciones de la licencia o la ley aplicable.
+
+[Autoría y permisos](COPYRIGHT.md) · [Arte y textos](ASSETS-LICENSE.md) · [Cómo contribuir](CONTRIBUTING.md) · [Componentes de terceros](THIRD-PARTY-NOTICES.md)
 
 ## Desarrollo
 

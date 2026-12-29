@@ -1,0 +1,136 @@
+LICENCIA DE CAMENA PARA USO NO COMERCIAL · VERSIÓN 1.0
+Copyright © 2026 Facundo Furlan
+
+1. Alcance
+
+Esta licencia se aplica a los materiales de Camena que se distribuyen con
+ella, incluidos el código, las pruebas, la documentación, los textos y el
+arte, aun cuando estén integrados en archivos JavaScript o CSS. El titular
+otorga los permisos siguientes solo sobre los derechos que le corresponden.
+Los componentes de terceros conservan sus propias condiciones.
+
+2. Permisos gratuitos
+
+Cualquier persona o entidad puede, de forma no exclusiva y en todo el mundo,
+
+a) descargar, instalar y ejecutar Camena como herramienta de escritura para
+   fines personales, educativos o profesionales, incluso en un empleo o
+   actividad remunerada, y hacer las copias privadas necesarias para su uso,
+   sincronización y respaldo,
+b) leer, estudiar, auditar y probar el código y realizar modificaciones
+   privadas para esos mismos fines,
+c) preparar y proponer cambios al proyecto oficial mediante los medios
+   previstos en CONTRIBUTING.md, incluidos los parches y las bifurcaciones
+   necesarios para esa colaboración, y
+d) mostrar capturas y grabaciones del plugin en funcionamiento para explicar,
+   enseñar, evaluar o reseñar Camena, incluso en medios monetizados, con
+   atribución al proyecto y sin sugerir patrocinio ni distribuir los recursos
+   por separado.
+
+El uso profesional permitido incluye escribir, publicar, licenciar y vender
+tus propios textos. Esta licencia no exige regalías ni atribución por esos
+textos y no concede al proyecto derecho alguno sobre tus notas o datos.
+La excepción profesional cubre el uso de Camena como herramienta de escritura,
+no la explotación comercial del plugin o sus materiales.
+
+3. Límites y avisos
+
+Salvo los permisos anteriores, los derechos concedidos directamente por la
+plataforma de alojamiento o lo permitido por la ley aplicable, se necesita
+autorización previa y escrita de los titulares correspondientes para
+
+a) publicar, compartir o redistribuir Camena, versiones modificadas o partes
+   protegidas de sus materiales, incluso gratuitamente,
+b) vender, alquilar, sublicenciar o cobrar por el acceso a Camena, ofrecerlo
+   como servicio o integrarlo en un producto o servicio para terceros, o
+c) extraer para reutilizar o distribuir sus ilustraciones, animaciones,
+   personajes, textos u otros recursos fuera de los usos autorizados.
+
+Conservá esta licencia, los avisos de autoría y los avisos de terceros en las
+copias del proyecto. No presentes una modificación como edición oficial.
+No se concede licencia de marca. Podés identificar el proyecto por su nombre
+de manera veraz. Estas condiciones respetan los permisos de alojamiento,
+visualización y bifurcación previstos por las condiciones aplicables de
+GitHub y no limitan derechos ni excepciones legales irrenunciables.
+
+4. Vigencia y responsabilidad
+
+Los permisos rigen mientras cumplas estas condiciones. Si las incumplís,
+cesan los permisos otorgados por esta licencia. Ello no afecta tus derechos
+sobre tus propios escritos. Se reservan los derechos no concedidos.
+
+Camena se ofrece en el estado en que se encuentra, sin garantías de
+funcionamiento ininterrumpido o de conservación de datos. En la medida
+permitida por la ley aplicable, los titulares y colaboradores excluyen
+garantías y responsabilidad por daños derivados del uso de Camena.
+Se mantienen las garantías y responsabilidades que la ley no permita excluir.
+
+La versión en español es la de referencia. La traducción al inglés que
+sigue se facilita para su consulta. Los avisos complementarios no amplían
+ni reducen los permisos de esta licencia.
+
+
+CAMENA NONCOMMERCIAL USE LICENSE · VERSION 1.0
+Copyright © 2026 Facundo Furlan
+
+1. Scope
+
+This license covers the Camena materials distributed with it, including code,
+tests, documentation, writing and artwork, even when embedded in JavaScript or
+CSS files. The holder grants the following permissions only to the extent of
+the rights they hold. Third-party components retain their own terms.
+
+2. Free permissions
+
+Any individual or entity may, on a worldwide, non-exclusive basis,
+
+a) download, install and run Camena as a writing tool for personal,
+   educational or professional purposes, including paid work, and make the
+   private copies needed for use, synchronization and backup,
+b) read, study, audit and test the code and make private modifications for
+   the same purposes,
+c) prepare and propose changes to the official project by the means described
+   in CONTRIBUTING.md, including patches and forks needed to contribute, and
+d) show screenshots and recordings of the running plugin to explain, teach,
+   evaluate or review Camena, including in monetized media, with credit to
+   the project and without implying endorsement or distributing assets
+   separately.
+
+Permitted professional use includes writing, publishing, licensing and selling
+your own work. This license requires no royalties or credit for that work and
+grants the project no rights to your notes or data. The professional exception
+covers the use of Camena as a writing tool, not commercial exploitation of
+the plugin or its materials.
+
+3. Limits and notices
+
+Except as permitted above, directly by the hosting platform or by applicable
+law, prior written permission from the relevant rights holders is required to
+
+a) publish, share or redistribute Camena, modified versions or protected
+   portions of its materials, even free of charge,
+b) sell, rent, sublicense or charge for access to Camena, offer it as a
+   service or integrate it into a product or service for others, or
+c) extract for reuse or distribute its illustrations, animations, characters,
+   text or other assets outside the permitted uses.
+
+Retain this license, authorship notices and third-party notices in project
+copies. Do not present a modification as an official edition. No trademark
+license is granted. You may identify the project truthfully by name. These
+terms respect hosting, viewing and forking permissions under the applicable
+GitHub terms and do not limit mandatory legal rights or exceptions.
+
+4. Term and liability
+
+Permissions remain in effect while you comply with these terms. If you
+breach them, the permissions granted by this license end. This does not
+affect your rights to your own writing. All rights not granted are reserved.
+
+Camena is provided as is, without guarantees of uninterrupted operation or
+data preservation. To the extent applicable law permits, holders and
+contributors disclaim warranties and liability for damages arising from use
+of Camena. Mandatory warranties and liabilities remain unaffected.
+
+The Spanish text controls. This English translation is provided for
+convenience. Supplementary notices do not change the permissions granted
+by this license.

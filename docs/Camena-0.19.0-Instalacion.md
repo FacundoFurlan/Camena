@@ -1,5 +1,7 @@
 # Camena 0.19.0 · Editoriales y recepción literaria
 
+**Español** · [English](Camena-0.19.0-Installation.md) · [README](../README.md)
+
 Plugin de escritorio para Obsidian. El ZIP se instala sin compilar.
 
 ## Actualizar desde la v0.18.0
